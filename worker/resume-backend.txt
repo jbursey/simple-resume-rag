@@ -1,0 +1,39 @@
+MATT MURDOCK
+Senior Backend Software Engineer
+New York, NY | matt.murdock@email.com | (212) 555-0183 | github.com/mmurdock-dev
+
+SUMMARY
+Senior Backend Software Engineer with 8+ years of experience designing, building, and scaling distributed microservices, public-facing APIs, and enterprise authentication systems. Specialized in high-concurrency JVM, Go, and .NET architectures, zero-trust security protocols, and event-driven integrations supporting millions of daily active users.
+
+TECHNICAL SKILLS
+Languages: Java (17/21), Go (Golang), C# (.NET 8), Python, SQL
+APIs & Protocols: REST, gRPC, GraphQL, WebSockets, Webhooks, OpenAPI/Swagger, Protobuf
+Auth & Security: OAuth 2.0, OpenID Connect (OIDC), JWT, SAML 2.0, RBAC/ABAC, mTLS, API Gateways (Kong, Envoy)
+Architecture & Messaging: Microservices, Event-Driven Architecture, Apache Kafka, RabbitMQ, Redis, PostgreSQL, MySQL
+Cloud & DevOps: AWS (ECS, EKS, Lambda, IAM, RDS), Docker, Kubernetes, Terraform, CI/CD (GitHub Actions), Datadog
+
+EXPERIENCE
+
+Senior Backend Engineer | Hell's Kitchen Commerce | New York, NY
+April 2022 – Present
+- Architected a centralized Identity and Access Management (IAM) service in Go supporting OAuth 2.0, OIDC, and fine-grained RBAC across 45+ internal microservices, processing 120K+ token validations per second at sub-12ms p99 latency.
+- Designed and launched versioned public REST and gRPC APIs in Java (Spring Boot) for third-party partner integrations, enforcing rate limiting, idempotency keys, and HMAC webhook signature verification.
+- Decomposed a legacy monolithic checkout service into domain-aligned microservices communicating asynchronously via Apache Kafka, eliminating cascading failures and boosting peak throughput by 3.5x.
+- Led the zero-downtime migration of service-to-service communication to mTLS using Envoy proxy, satisfying SOC 2 Type II and PCI-DSS compliance audits.
+
+Backend Software Engineer | Nelson & Page Financial Tech | New York, NY
+August 2019 – March 2022
+- Built high-throughput payment settlement and ledger APIs in C# (.NET Core) and PostgreSQL, handling $450M+ in monthly transaction volume with strict ACID guarantees and automated reconciliation.
+- Implemented an enterprise Single Sign-On (SSO) gateway integrating SAML 2.0 and OIDC identity providers (Okta, Azure AD) for 1,200+ B2B enterprise clients.
+- Engineered distributed caching strategies with Redis and optimistic concurrency controls to resolve hot-key contention during flash traffic events, reducing database CPU utilization by 60%.
+- Standardized OpenTelemetry tracing and structured logging across 20+ backend services, cutting root-cause debugging time for production incidents by 50%.
+
+Software Engineer | MetroCore Solutions | Boston, MA
+June 2018 – July 2019
+- Developed and maintained RESTful microservices in Java and Spring Boot for user profile management, notifications, and billing workflows.
+- Built automated integration and contract test suites using Testcontainers and JUnit, increasing deployment frequency from bi-weekly to multiple times per day.
+- Refactored slow SQL queries and optimized composite indexing strategies in MySQL, reducing average API endpoint response times from 340ms to 65ms.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Columbia University | New York, NY | Graduated 2018

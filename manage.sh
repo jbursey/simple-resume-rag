@@ -75,6 +75,7 @@ case "$ACTION" in
         echo "==== Pulling Models"
         echo "==================="
         podman container exec local-container-ollama ollama pull llama3.2
+        podman container exec local-container-ollama ollama pull nomic-embed-text
         podman container exec local-container-ollama ollama list 
 
         echo ""
