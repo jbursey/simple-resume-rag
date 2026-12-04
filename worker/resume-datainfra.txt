@@ -1,0 +1,38 @@
+REED RICHARDS
+Staff Data Infrastructure Engineer
+New York, NY | reed.richards@email.com | (212) 555-0147 | github.com/rrichards-data
+
+SUMMARY
+Distributed systems and data infrastructure engineer with 9+ years of experience architecting, scaling, and operating high-throughput storage, streaming, and caching platforms. Proven track record managing multi-terabyte relational and NoSQL clusters, low-latency event streaming pipelines, and resilient Kubernetes-based data tiers supporting 100B+ daily operations.
+
+TECHNICAL SKILLS
+Databases & Storage: MySQL, Vitess, PostgreSQL, Cassandra, MongoDB, DynamoDB, ClickHouse, Redis, Memcached
+Streaming & Messaging: Apache Kafka, Apache Flink, Debezium (CDC), RabbitMQ, Schema Registry
+Infrastructure & Orchestration: Kubernetes (EKS/GKE), Terraform, Docker, AWS (EC2, S3, EBS, RDS, MSK), Linux Internals
+Observability & Languages: Go (Golang), Java, Python, SQL, Prometheus, Grafana, OpenTelemetry, eBPF
+
+EXPERIENCE
+
+Staff Data Infrastructure Engineer | NexusCloud Systems | New York, NY
+March 2023 – Present
+- Architected and scaled a sharded MySQL/Vitess cluster on Kubernetes spanning 600+ shards and 1.2 PB of storage, sustaining 95B+ daily queries at 99.995% availability.
+- Designed a multi-region, active-active Apache Kafka backbone handling 1.8M events/sec with tiered storage, reducing cross-AZ data transfer and broker storage costs by 34%.
+- Built a custom Go control-plane operator to automate zero-downtime schema migrations, automated failover drills, and dynamic shard resharding across AWS Availability Zones.
+- Led the migration of real-time analytics workloads from legacy RDBMS replicas to ClickHouse via Debezium CDC pipelines, cutting p99 analytical query latency from 4.2s to 180ms.
+
+Senior Distributed Systems Engineer | Veridian Financial | New York, NY
+June 2019 – February 2023
+- Managed mission-critical PostgreSQL and Apache Cassandra clusters powering high-frequency ledger and fraud detection services with strict sub-10ms SLA requirements.
+- Deployed and tuned a distributed Redis Enterprise caching tier (40+ TB RAM) with custom eviction policies and read-through fallback logic, offloading 78% of primary database read traffic.
+- Engineered an event-driven Change Data Capture (CDC) platform using Kafka Connect and Apache Flink to synchronize transactional state across 14 downstream microservices.
+- Authored automated disaster recovery runbooks and chaos-testing suites, reducing Mean Time to Recovery (MTTR) during regional storage degradations from 45 minutes to under 3 minutes.
+
+Data Platform Engineer | PulseStream Media | Seattle, WA
+July 2017 – May 2019
+- Operated multi-tenant MongoDB and DynamoDB data stores supporting user session state and content metadata for 35M+ monthly active users.
+- Replaced legacy batch ETL cron jobs with real-time Kafka streaming consumers written in Java and Python, decreasing data freshness lag from 6 hours to under 5 seconds.
+- Migrated telemetry and alerting pipelines from Graphite to Prometheus and Grafana, establishing automated SLO burn-rate alerts across 400+ stateful nodes.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Empire State University | New York, NY | Graduated 2017

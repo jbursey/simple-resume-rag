@@ -1,0 +1,40 @@
+CLINT BARTON
+Principal Full-Stack & Generalist Software Engineer
+Waverly, IA (Remote) | clint.barton@email.com | (319) 555-0129 | github.com/cbarton-fullstack
+
+/// ABOUT
+Pragmatic, product-focused Full-Stack Generalist with 10+ years of experience owning features end-to-end—from database schema design and backend APIs to frontend UI, cloud infrastructure, and CI/CD pipelines. Thrives in fast-moving environments bridging product gaps, stabilizing legacy systems, and shipping high-leverage tools across the entire stack.
+
+/// TECHNICAL TOOLKIT
+- Backend & APIs:       Node.js (Express/NestJS), Python (FastAPI/Django), Go, REST, GraphQL, WebSockets
+- Frontend & Mobile:    React, Next.js, TypeScript, Tailwind CSS, HTML/CSS, React Native
+- Data & Caching:       PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Prisma, SQLAlchemy
+- Cloud, Infra & Ops:   AWS (ECS, Lambda, S3, RDS, SQS), Docker, Kubernetes, Terraform, GitHub Actions, Linux
+
+/// EXPERIENCE
+
+>> Principal Full-Stack Engineer (Founding / Tech Lead)
+   StrikeTeam Logistics | Remote
+   2022 – Present
+   - Owned end-to-end architecture for a real-time fleet dispatch and inventory platform, taking core features from initial Postgres data modeling and Node.js/GraphQL APIs through to the React/TypeScript operator console.
+   - Built an automated route-optimization and webhook ingestion worker pipeline using Python, Redis queues, and AWS SQS, processing 250K+ daily telemetry updates with zero dropped payloads.
+   - Replaced fragmented deployment scripts with unified Terraform modules and GitHub Actions CI/CD pipelines on AWS ECS, cutting deployment lead time from 2 hours to 8 minutes.
+   - Mentored 6 product engineers across frontend and backend disciplines, establishing shared TypeScript monorepo tooling, E2E Playwright tests, and on-call incident runbooks.
+
+>> Senior Full-Stack Software Engineer
+   Aegis Health Systems | Minneapolis, MN
+   2019 – 2022
+   - Delivered patient intake and clinician scheduling workflows across a React web app, React Native mobile client, and Python (FastAPI) backend serving 80+ regional clinics.
+   - Diagnosed and resolved critical database bottlenecks by introducing Redis caching, read replicas, and targeted PostgreSQL index tuning, lowering p95 API latency from 900ms to 110ms.
+   - Integrated third-party EHR systems, Stripe billing, and Twilio SMS notifications, automating manual administrative tasks and saving clinic staff ~15 hours per week per location.
+   - Built internal admin tooling and self-service feature-flag dashboards that enabled product managers to safely roll out A/B tests without engineering intervention.
+
+>> Full-Stack Software Engineer
+   Precision Digital Agency | Chicago, IL
+   2016 – 2019
+   - Designed, built, and deployed custom web applications, e-commerce platforms, and internal CRMs for 15+ B2B and consumer clients using Node.js, React, MySQL, and MongoDB.
+   - Managed Linux VPS and AWS cloud hosting environments, configuring Nginx reverse proxies, automated SSL renewals, database backups, and Prometheus monitoring.
+   - Frequently stepped into client-facing technical discovery sessions to scope MVPs, estimate trade-offs, and deliver working prototypes under tight deadlines.
+
+/// EDUCATION
+B.S. in Software Engineering — Iowa State University (2016)

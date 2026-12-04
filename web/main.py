@@ -117,6 +117,7 @@ async def chat_stream(body: ChatRequest, request: Request):
         print("\n")
         print(prompt_injection, flush=True)
         print("\n")
+        
 
         stream = await client.chat(
             model="llama3.2",

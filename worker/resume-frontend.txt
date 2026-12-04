@@ -1,0 +1,47 @@
+================================================================================
+PETER PARKER
+Senior Frontend & Full-Stack Web Engineer
+Queens, NY | peter.parker@email.com | (718) 555-0162 | github.com/pparker-ui
+================================================================================
+
+PROFILE
+Product-minded Senior Frontend Engineer with 7+ years of experience building fast, accessible, and responsive web applications. Deep expertise in React, Next.js, Angular, and TypeScript, paired with full-stack Python (FastAPI) capabilities to bridge complex UI state with real-time backend APIs.
+
+--------------------------------------------------------------------------------
+CORE COMPETENCIES
+--------------------------------------------------------------------------------
+* Frontend Frameworks:  React 19, Next.js (App Router, SSR/ISR), Angular (v16+), Vanilla JS (ES2024+)
+* Languages & Styling:  TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, SCSS, CSS Modules
+* State & Data Fetching: React Query (TanStack), Redux Toolkit, RxJS, NgRx, GraphQL, SSE/WebSockets
+* Backend & BFF Layer:  Python, FastAPI, Pydantic, Uvicorn, Node.js, REST APIs, OpenAPI
+* Testing & Performance: Playwright, Cypress, Jest, Vitest, Core Web Vitals, Lighthouse, WCAG 2.2 AA
+
+--------------------------------------------------------------------------------
+WORK HISTORY
+--------------------------------------------------------------------------------
+
+[2023 – Present]  SENIOR FRONTEND ENGINEER
+                  Daily Bugle Digital Media | New York, NY
+                  * Led the migration of a high-traffic editorial and live-news platform from legacy AngularJS to Next.js and TypeScript, improving Largest Contentful Paint (LCP) by 48% and boosting mobile SEO rankings.
+                  * Built a Backend-for-Frontend (BFF) aggregation layer in Python (FastAPI) to unify 6 upstream content and personalization APIs, cutting client-side network waterfalls by 65%.
+                  * Architected a shared multi-brand design system and accessible component library (WCAG 2.2 AA) used by 35+ engineers across web properties.
+                  * Implemented real-time live-blogging and breaking-news feeds using Server-Sent Events (SSE) and optimistic UI updates for 4M+ daily readers.
+
+[2020 – 2023]     FRONTEND SOFTWARE ENGINEER
+                  Oscorp BioLabs Portal | New York, NY
+                  * Developed interactive laboratory telemetry dashboards and data visualization workflows in Angular, RxJS, and TypeScript for enterprise research teams.
+                  * Engineered zero-dependency Vanilla JavaScript and Web Components widgets embedded across third-party partner portals, keeping bundle sizes under 18 KB gzipped.
+                  * Built FastAPI endpoints and automated TypeScript client codegen from OpenAPI schemas, eliminating runtime API contract mismatches across frontend releases.
+                  * Introduced end-to-end automated browser testing with Playwright in CI, reducing production UI regressions by 70%.
+
+[2019 – 2020]     JUNIOR WEB DEVELOPER
+                  Midtown Interactive Studio | Brooklyn, NY
+                  * Built responsive marketing sites, interactive product configurators, and e-commerce storefronts using React, Vanilla JavaScript, and semantic HTML/CSS.
+                  * Refactored legacy jQuery DOM manipulation codebases into modular ES6+ components and modern CSS Grid/Flexbox layouts.
+                  * Collaborated directly with UX designers to translate Figma prototypes into pixel-accurate, cross-browser web interfaces.
+
+--------------------------------------------------------------------------------
+EDUCATION & CERTIFICATIONS
+--------------------------------------------------------------------------------
+* B.S. in Computer Science — Empire State University (2019)
+* AWS Certified Cloud Practitioner
